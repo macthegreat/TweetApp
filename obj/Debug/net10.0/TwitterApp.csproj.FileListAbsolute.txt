@@ -1,0 +1,14 @@
+/Users/administrator/TwitterApp/bin/Debug/net10.0/TwitterApp
+/Users/administrator/TwitterApp/bin/Debug/net10.0/TwitterApp.deps.json
+/Users/administrator/TwitterApp/bin/Debug/net10.0/TwitterApp.runtimeconfig.json
+/Users/administrator/TwitterApp/bin/Debug/net10.0/TwitterApp.dll
+/Users/administrator/TwitterApp/bin/Debug/net10.0/TwitterApp.pdb
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.AssemblyInfoInputs.cache
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.AssemblyInfo.cs
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.csproj.CoreCompileInputs.cache
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.dll
+/Users/administrator/TwitterApp/obj/Debug/net10.0/refint/TwitterApp.dll
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.pdb
+/Users/administrator/TwitterApp/obj/Debug/net10.0/TwitterApp.genruntimeconfig.cache
+/Users/administrator/TwitterApp/obj/Debug/net10.0/ref/TwitterApp.dll
